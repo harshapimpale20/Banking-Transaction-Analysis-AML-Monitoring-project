@@ -3,12 +3,11 @@
 ## Project Overview
 This project analyzes banking transaction data to identify suspicious transactions and potential money laundering indicators.
 
-Original Dataset 
-- https://drive.google.com/file/d/1OTlCW9R267sRjzZ2TZ-bYQi__fhuC3uJ/view?usp=drive_link
-SQL – Cleaned Dataset
-- https://drive.google.com/file/d/1DLEZgyHe2X_YqiAH1_1vfA_6rv321wmY/view?usp=drive_link
-Excel – Data Overview
-- https://drive.google.com/file/d/1GeczrRG9yFvuannkwPlYhBrqXoVLtiD_/view?usp=drive_link
+Original Dataset  - https://drive.google.com/file/d/1OTlCW9R267sRjzZ2TZ-bYQi__fhuC3uJ/view?usp=drive_link
+
+SQL Cleaned Dataset - https://drive.google.com/file/d/1DLEZgyHe2X_YqiAH1_1vfA_6rv321wmY/view?usp=drive_link
+
+Excel Data Overview -  https://drive.google.com/file/d/1GeczrRG9yFvuannkwPlYhBrqXoVLtiD_/view?usp=drive_link
 
 ## Dataset
 - Total transactions: 1,048,575
